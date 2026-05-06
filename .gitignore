@@ -1,0 +1,9 @@
+.venv/
+.model
+models/
+data/chroma/
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.log
